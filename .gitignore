@@ -1,0 +1,19 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Large Datasets and Archives
+archive/
+*.sqlite
+*.csv
+
+# Jupyter Notebook Checkpoints and Cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+.DS_Store
