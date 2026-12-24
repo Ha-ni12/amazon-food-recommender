@@ -54,8 +54,8 @@ The system was evaluated on the $20\%$ held-out test histories of **1,000 highly
 ### Installation
 Clone the repository and install the dependencies:
 ```bash
-git clone https://github.com/Ha-ni12/Amazon-Fine-Food-Recommender-A-Comparative-Study-of-Sparse-Vector-Metrics.git
-cd Amazon-Fine-Food-Recommender-A-Comparative-Study-of-Sparse-Vector-Metrics
+git clone https://github.com/Ha-ni12/amazon-food-recommender.git
+cd amazon-food-recommender
 pip install -r requirements.txt
 ```
 
